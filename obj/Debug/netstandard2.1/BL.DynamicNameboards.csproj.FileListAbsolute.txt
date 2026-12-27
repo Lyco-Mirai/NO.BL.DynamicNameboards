@@ -1,0 +1,10 @@
+D:\Modding\BL_NuclearOptionProjects\Addons\Output\Debug\netstandard2.1\BL.DynamicNameboards.deps.json
+D:\Modding\BL_NuclearOptionProjects\Addons\Output\Debug\netstandard2.1\BL.DynamicNameboards.dll
+D:\Modding\BL_NuclearOptionProjects\Addons\Output\Debug\netstandard2.1\BL.DynamicNameboards.pdb
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.DynamicNameboards.csproj.AssemblyReference.cache
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.DynamicNameboards.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.DynamicNameboards.csproj.CoreCompileInputs.cache
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.DynamicNameboards.sourcelink.json
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.Dynam.4ED3ED84.Up2Date
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.DynamicNameboards.dll
+D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\obj\Debug\netstandard2.1\BL.DynamicNameboards.pdb

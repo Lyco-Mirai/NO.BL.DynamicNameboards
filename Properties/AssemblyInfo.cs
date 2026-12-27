@@ -1,0 +1,19 @@
+﻿using System.Resources;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using BL.DynamicNameboards;
+
+[assembly: AssemblyTitle(MyPluginInfo.PLUGIN_FULL_NAME)]
+[assembly: AssemblyDescription(MyPluginInfo.PLUGIN_DESCRIPTION)]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany(MyPluginInfo.PLUGIN_AUTHOR_GROUP)]
+[assembly: AssemblyProduct(MyPluginInfo.PLUGIN_NAME)]
+[assembly: AssemblyCopyright("")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+[assembly: ComVisible(false)]
+[assembly: Guid("38c6decc-96d7-4184-b8e0-969c67ce8d9f")]
+[assembly: AssemblyVersion(MyPluginInfo.PLUGIN_VERSION)]
+[assembly: AssemblyFileVersion(MyPluginInfo.PLUGIN_BUILD_VERSION)]
+[assembly: NeutralResourcesLanguage("en-GB")]

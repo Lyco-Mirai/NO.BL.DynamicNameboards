@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = BL.DynamicNameboards
+build_property.ProjectDir = D:\Modding\BL_NuclearOptionProjects\Addons\BL.DynamicNameboards\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
