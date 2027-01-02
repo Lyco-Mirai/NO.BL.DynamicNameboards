@@ -9,20 +9,21 @@ using System.Reflection;
 using System.Text.RegularExpressions;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-namespace BL.DynamicNameboards
+namespace BL.AdvancedNavalRework
 {
     public static class MyPluginInfo
     {
-        public const string PLUGIN_GUID = "BL.DynamicNameboards";
-        public const string PLUGIN_NAME = "BL - Dynamic Nameboards";
-        public const string PLUGIN_FULL_NAME = "BL - Dynamic Nameboards";
-        public const string PLUGIN_VERSION = "0.0.2";
+        public const string PLUGIN_GUID = "BL.AdvancedNavalRework";
+        public const string PLUGIN_NAME = "BL - Advanced Naval Rework";
+        public const string PLUGIN_FULL_NAME = "BL - Advanced Naval Reworks";
+        public const string PLUGIN_VERSION = "0.0.6";
         public const string PLUGIN_BUILD = LibraryBuildInfo.CounterStr;
         public const string PLUGIN_BUILD_VERSION = PLUGIN_VERSION + "." + PLUGIN_BUILD;
 
-        public const string PLUGIN_DESCRIPTION = "BL - Dynamic Nameboards";
-        public const string PLUGIN_GAME_VERSION = "0.35.3";
+        public const string PLUGIN_DESCRIPTION = "BL - Advanced Naval Rework";
+        public const string PLUGIN_GAME_VERSION = "0.35.4";
         public const string PLUGIN_AUTHOR_GROUP = "Blight Landsystems";
         public const string PLUGIN_PRIMARY_AUTHOR = "MLonsdale";
         public static readonly string[] PLUGIN_AUTHORS = new string[] { "MLonsdale" };
@@ -39,25 +40,38 @@ namespace BL.DynamicNameboards
             Logger = base.Logger;
             Logger.LogInfo((object)$"[{MyPluginInfo.PLUGIN_AUTHOR_GROUP}] '{MyPluginInfo.PLUGIN_NAME}' active.");
 
+            ShipInfoTools.LoadDatabase();
+
             harmony = new Harmony(MyPluginInfo.PLUGIN_GUID);
             harmony.PatchAll();
+
+            SceneManager.sceneUnloaded += _ => ShipInfoRegistry.ResetForNewMission();
+
             Logger.LogInfo((object)$"[{MyPluginInfo.PLUGIN_AUTHOR_GROUP}] Patches applied, awaiting Blueprinter load sequence.");
 
-            if (false) {
+            foreach (var t in typeof(Unit).Assembly.GetTypes())
+            {
+                if (t.Name.IndexOf("Setting", System.StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    t.Name.IndexOf("Option", System.StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    if (typeof(UnityEngine.MonoBehaviour).IsAssignableFrom(t))
+                    {
+                        Logger.LogInfo($"[Settings UI Type] {t.FullName}");
+                    }
+                }
+            }
+
+            bool _enableAdvancedDebugging = false;
+            if (_enableAdvancedDebugging) {
                 foreach (var m in AccessTools.GetDeclaredMethods(typeof(Ship)))
                 Logger.LogInfo($"[Ship Method] {m.Name}");
-            }
-            if (false) {
+
                 foreach (var m in AccessTools.GetDeclaredMethods(typeof(Unit)))
                 Logger.LogInfo($"[Unit Method] {m.Name}");
-            }
-            if (false)
-            {
+
                 foreach (var m in AccessTools.GetDeclaredMethods(typeof(UnitMapIcon)))
                 Logger.LogInfo($"[Map Icon Method] {m.Name}");
-            }
-            if (true)
-            {
+
                 foreach (var t in typeof(Unit).Assembly.GetTypes())
                 {
                     if (t.Name.IndexOf("Kill", System.StringComparison.OrdinalIgnoreCase) >= 0 ||
@@ -72,7 +86,6 @@ namespace BL.DynamicNameboards
                         }
                     }
                 }
-
             }
         }
     }

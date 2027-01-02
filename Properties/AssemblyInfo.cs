@@ -2,7 +2,7 @@
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
-using BL.DynamicNameboards;
+using BL.AdvancedNavalRework;
 
 [assembly: AssemblyTitle(MyPluginInfo.PLUGIN_FULL_NAME)]
 [assembly: AssemblyDescription(MyPluginInfo.PLUGIN_DESCRIPTION)]

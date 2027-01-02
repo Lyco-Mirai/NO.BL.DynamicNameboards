@@ -1,2 +1,5 @@
 /.vs
 BLKeyFile.pfx
+/Plugin.cs.meta
+*.meta
+*.xcf

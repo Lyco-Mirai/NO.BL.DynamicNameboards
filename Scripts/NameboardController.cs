@@ -2,7 +2,7 @@ using System;
 using TMPro;
 using UnityEngine;
 
-namespace BL.DynamicNameboards
+namespace BL.AdvancedNavalRework
 {
     public class NameboardController : MonoBehaviour
     {

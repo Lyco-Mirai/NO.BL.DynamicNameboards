@@ -1,0 +1,837 @@
+{
+    "DataVersion": [0,0,4],
+    "Factions": [
+        {
+            "FactionName": "BDF",
+            "FactionPrefix": "BDF",
+            "Ships": [
+                {
+                    "ShipType": "Carrier",
+                    "ShipClass": "Annex",
+                    "ShipName": "Annex",
+                    "ShipCaptain": "Capt. Alistair Vance",
+                    "ShipID": "R29",
+                    "Maps": ["ANY"]
+                },
+                {
+                    "ShipType": "Carrier",
+                    "ShipClass": "Annex",
+                    "ShipName": "Boscali",
+                    "ShipCaptain": "Eleanor Thorne",
+                    "ShipID": "R30",
+                    "Maps": ["ANY"]
+                },
+                {
+                    "ShipType": "Carrier",
+                    "ShipClass": "Annex",
+                    "ShipName": "Federation",
+                    "ShipCaptain": "Marcus Caldwell",
+                    "ShipID": "R31",
+                    "Maps": ["ANY"]
+                },
+                {
+                    "ShipType": "Frigate",
+                    "ShipClass": "Argus",
+                    "ShipName": "Argus",
+                    "ShipCaptain": "",
+                    "ShipID": "F144",
+                    "Maps": ["ANY"]
+                }
+            ],
+            "Captains": {
+                "MapAdmirals": [
+                    {
+                        "ID": "",
+                        "Rank": "Admiral",
+                        "RankShort": "Adm",
+                        "NameFull": "Sir Malcolm Vance",
+                        "Gender": "Male",
+                        "Specialisation": "Supreme Naval Architect",
+                        "Description": "A cold-blooded strategic planner who spent a decade war-gaming full-scale archipelago conflicts before taking command of the entire Boscali theater. Vance views individual task forces as interlocking pieces on a theater-wide chessboard—coordinating carrier air wings, land-based AWACS, and forward-deployed destroyers into a single seamless sensor-to-shooter network across the entire map.",
+                        "Effects": [
+                            { 
+                                "DisplayName": "Joint Theater Datalink",
+
+                                "DetectionRange": 15,
+                                "DatalinkBuff": 15
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Admiral",
+                        "RankShort": "Adm",
+                        "NameFull": "Dame Victoria Ashworth",
+                        "Gender": "Female",
+                        "Specialisation": "Grand Fleet Bombardment & Strike Commander",
+                        "Description": "A decorated surface-warfare veteran who earned her knighthood holding the southern straits against three consecutive PALA carrier task forces. Ashworth believes the best defense is shattering the enemy's fleet before they ever clear their home harbors—coordinating synchronized railgun barrages and long-range anti-ship missile salvos across every sector of the map.",
+                        "Effects": [
+                            { 
+                                "DisplayName": "Broadside Supremacy",
+
+                                "Damage": 20,
+                                "MissileFireSpeed": 25,
+                                "RCS": 20
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Admiral",
+                        "RankShort": "Adm",
+                        "NameFull": "Alistair Sterling-Hayes",
+                        "Gender": "Male",
+                        "Specialisation": "Silent Archipelago & Interdiction Commander",
+                        "Description": "A former stealth-corvette commodore and naval intelligence director who turned Boscali's island chains into an invisible kill zone. Sterling-Hayes disperses his ships into dark, radar-silent hunter-killer groups that stalk enemy convoys and strike carriers from unexpected angles before vanishing back into coastal clutter.",
+                        "Effects": [
+                            { 
+                                "DisplayName": "Ghost Armada",
+
+                                "Damage": 25,
+                                "PartIntegrity": -25,
+                                "RCS": -20
+                            }
+                        ]
+                    }
+                ],
+                "FleetAdmirals": [
+                    {
+                        "ID": "",
+                        "Rank": "Vice Admiral",
+                        "RankShort": "VAdm",
+                        "NameFull": "Beatrice Alvarez",
+                        "Gender": "Female",
+                        "Specialisation": "Integrated Air-Defense",
+                        "Description": "A former air-defense cruiser captain who survived a saturation cruise-missile ambush during the early border skirmishes, Alvarez rewrote the fleet's networked fire-control doctrine. She treats every ship's radar and VLS battery as part of a single overlapping shield—ruthlessly drilling her crews until intercepting sea-skimming missiles becomes muscle memory.",
+                        "Effects": [                           
+                            { 
+                                "DisplayName": "Aegis Umbrella",
+
+                                "MovementSpeed": -10,
+                                "DetectionRange": 20,
+                                "ReloadSpeed": -15,
+                                "LockSpeed": -15
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Vice Admiral",
+                        "RankShort": "VAdm",
+                        "NameFull": "Julian Mercer",
+                        "Gender": "Female",
+                        "Specialisation": "Carrier Strike Tactician",
+                        "Description": "Rising through the ranks as a naval aviator before taking command of Boscali's first Annex-class carrier (BDF Annex), Mercer views warships as mobile airbases first and surface combatants second. Known for standing on the flag bridge with a stopwatch during flight operations, she pushes deck crews to launch and recover strike packages at breakneck pace.",
+                        "Effects": [                           
+                            { 
+                                "DisplayName": "Rapid Deck Cycle",
+                                
+                                "CarrierReplenishRate": -25,
+                                "CarrierReplenishStorage": 20,
+                                "RCS": 15
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Vice Admiral",
+                        "RankShort": "VAdm",
+                        "NameFull": "Henrik Lindholm",
+                        "Gender": "Male",
+                        "Specialisation": "Littoral & Surface Warfare Specialist",
+                        "Description": "Raised in the rocky archipelagos of the northern coast of the Heartland, Lindholm cut his teeth commanding stealth corvettes in narrow, radar-cluttered channels. He distrusts loud active sensors and massive fleet formations, preferring dark, silent wolfpacks that slip through island chains to ambushing enemy task forces at point-blank range.",
+                        "Effects": [                            
+                            { 
+                                "DisplayName": "Silent Vanguard",
+                                
+                                "CannonFireSpeed": 15,
+                                "DetectionRange": -15,
+                                "RCS": -20
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Vice Admiral",
+                        "RankShort": "VAdm",
+                        "NameFull": "Electronic Warfare & Decoy Specialist",
+                        "Gender": "Female",
+                        "Specialisation": "Littoral & Surface Warfare Specialist",
+                        "Description": "A signals-intelligence officer turned task force commander, Vance-Kerr believes the best way to survive an anti-ship missile strike is to make the enemy shoot at empty water. Her ships deploy synchronized chaff clouds, false-target jammers, and frequency-hopping datalinks that turn an entire battlegroup into a blur of ghost contacts on enemy scopes.",
+                        "Effects": [
+                            { 
+                                "DisplayName": "Phantom Fleet",
+
+                                "JammingStrength": 30,
+                                "HostileLockSpeed": -25,
+                                "MissileRange": -15,
+                                "RCS": -15
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Vice Admiral",
+                        "RankShort": "VAdm",
+                        "NameFull": "Viktor Sokolov",
+                        "Gender": "Male",
+                        "Specialisation": "Damage Control & Heavy Endurance Commander",
+                        "Description": "Famous for being able to somehow bring a crippled destroyer back to port after taking two anti-ship missile hits and a near-miss nuclear shockwave, Sokolov drills damage-control teams harder than gunnery crews. Under his command, every bulkhead is sealed, redundant power buses stay hot, and ships keep fighting long after enemy intelligence marks them sunk.",
+                        "Effects": [
+                            { 
+                                "DisplayName": "Swift Damage Control",
+
+                                "PartIntegrity": 30,
+                                "FireChance": -30,
+                                "MovementSpeed": -15,
+                                "RCS": 15
+                            }
+                        ]
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Vice Admiral",
+                        "RankShort": "VAdm",
+                        "NameFull": "Tamis Galloway",
+                        "Gender": "Female",
+                        "Specialisation": "Amphibious & High-Speed Flotilla Commander",
+                        "Description": "A former fast-attack craft commodore who orchestrated three simultaneous island landings in a single night, Galloway treats naval warfare as a high-speed race for coastal territory. She pushes hovercraft, patrol boats, and escorts at flank speed straight into contested beaches before defenders can organize a counterattack.",
+                        "Effects": [
+                            { 
+                                "DisplayName": "Swift Damage Control",
+
+                                "PartIntegrity": -5,
+                                "CarrierReplenishStorage": -15,
+                                "AmmoStorage": -20,
+                                "MovementSpeed": 20,
+                                "CaptureStrength": 30,
+                                "RCS": 20
+                            }
+                        ]
+                    }
+                ],
+                "ShipCaptains": [
+                    {
+                        "ID": "",
+                        "Rank": "Captain",
+                        "RankShort": "Capt",
+                        "NameFull": "Alistair Vance",
+                        "Specialisation": "Carrier",
+                        "Gender": "Male",
+                        "Description": "A former FS-20 Vortex squadron commander who treats his amphibious assault deck like a floating fortress; calm on the radio even when inbound anti-ship missiles are skimming the waves.",
+                        "Skill": {
+                            "Formation": 10,
+                            "Spotting": 10,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Captain",
+                        "RankShort": "Capt",
+                        "NameFull": "Eleanor Thorne",
+                        "Specialisation": "Carrier",
+                        "Gender": "Female",
+                        "Description": "Known for aggressive littoral insertions, she prefers pushing the Annex and her OTB-31 hovercraft dangerously close to contested coastlines to keep BDF ground units supplied.",
+                        "Skill": {
+                            "Formation": 2,
+                            "Spotting": 10,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Captain",
+                        "RankShort": "Capt",
+                        "NameFull": "Marcus Caldwell",
+                        "Specialisation": "Carrier",
+                        "Gender": "Male",
+                        "Description": "Speaks in dry, clipped naval brevity on the comms—the exact kind of captain who treats a nuclear flash on the horizon as just another line item in the ship's damage-control log.",
+                        "Skill": {
+                            "Formation": 10,
+                            "Spotting": 10,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    },
+
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Roland Hayes",
+                        "Specialisation": "LFD",
+                        "Gender": "Male",
+                        "Description": "A former naval helicopter pilot who can cycle a packed flight deck of rotary-wing and jump-jet strike packages in rough seas without losing a second.",
+                        "Skill": {
+                            "Formation": 6,
+                            "Spotting": 10,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Phoebe Sinclair",
+                        "Specialisation": "LFD",
+                        "Gender": "Female",
+                        "Description": "Specializes in parking her Cursor just behind coastal islands to serve as a forward rearming and refueling lily-pad for BDF strike flights.",
+                        "Skill": {
+                            "Formation": 2,
+                            "Spotting": 10,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Declan Byrne",
+                        "Specialisation": "LFD",
+                        "Gender": "Male",
+                        "Description": "Treats his light carrier like a mobile drone-and-gunship hive, keeping constant low-altitude air cover overhead to hunt enemy patrol craft.",
+                        "Skill": {
+                            "Formation": 2,
+                            "Spotting": 10,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    },
+
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Gareth Hale",
+                        "Specialisation": "Frigate",
+                        "Gender": "Male",
+                        "Description": "Obsessed with long-range air defense and early warning; runs a tight, by-the-book CIC and always positions his Argus-class directly between incoming PALA cruise missiles and the other ships he as been assigned to escort.",
+                        "Skill": {
+                            "Concealment": 3,
+                            "Communication": 10,
+                            "Formation": 10,
+                            "Manuvering": 10,
+                            "Spotting": 10,
+                            "Intelligence": 8,
+                            "Courage": 10,
+                            "Defence": 10,
+                            "Attack": 2
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Clara Sterling",
+                        "Specialisation": "Frigate",
+                        "Gender": "Female",
+                        "Description": "Known for cool-headed electronic warfare and last-second CIWS/SAM intercepts, earning a reputation across the Boscali fleet as the best picket-line skipper in the navy.",
+                        "Skill": {
+                            "Concealment": 1,
+                            "Communication": 10,
+                            "Formation": 10,
+                            "Manuvering": 8,
+                            "Spotting": 10,
+                            "Intelligence": 8,
+                            "Courage": 7,
+                            "Defence": 10,
+                            "Attack": 2
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Owen Pritchard",
+                        "Specialisation": "Frigate",
+                        "Gender": "Male",
+                        "Description": "A dry-humored coastal patrol veteran who worked his way up from Surf patrol boats to command an Argus-class frigate; never wastes a word on comms unless a hostile appears on the horizon.",
+                        "Skill": {
+                            "Concealment": 7,
+                            "Communication": 10,
+                            "Formation": 8,
+                            "Manuvering": 5,
+                            "Spotting": 8,
+                            "Intelligence": 8,
+                            "Courage": 7,
+                            "Defence": 7,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Nadia Lin",
+                        "Specialisation": "Frigate",
+                        "Gender": "Female",
+                        "Description": "Treats her frigate's VLS cells like a sniper rifle, pushing ahead of the main task force to ambush low-flying PALA strike packages before they ever acquire the carriers.",
+                        "Skill": {
+                            "Concealment": 3,
+                            "Communication": 8,
+                            "Formation": 8,
+                            "Manuvering": 5,
+                            "Spotting": 8,
+                            "Intelligence": 7,
+                            "Courage": 7,
+                            "Defence": 8,
+                            "Attack": 10
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Simon Whitaker",
+                        "Specialisation": "Frigate",
+                        "Gender": "Male",
+                        "Description": "Prefers solitary radar-watch stations on the outer flank of a battlegroup, famous for spotting sea-skimming anti-ship missiles seconds before automated alerts trigger.",
+                        "Skill": {
+                            "Concealment": 2,
+                            "Communication": 8,
+                            "Formation": 10,
+                            "Manuvering": 5,
+                            "Spotting": 10,
+                            "Intelligence": 9,
+                            "Courage": 5,
+                            "Defence": 10,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Fiona MacLeod",
+                        "Specialisation": "Frigate",
+                        "Gender": "Female",
+                        "Description": "Raised in rough northern waters, she handles her frigate at flank speed through heavy swells while keeping her SAM directors locked solid.",
+                        "Skill": {
+                            "Concealment": 5,
+                            "Communication": 8,
+                            "Formation": 9,
+                            "Manuvering": 8,
+                            "Spotting": 10,
+                            "Intelligence": 9,
+                            "Courage": 8,
+                            "Defence": 10,
+                            "Attack": 6
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Trevor Holloway",
+                        "Specialisation": "Frigate",
+                        "Gender": "Male",
+                        "Description": "Drills his deck crews relentlessly on rapid close-in defense and naval gunfire support for coastal ground troops.",
+                        "Skill": {
+                            "Concealment": 3,
+                            "Communication": 8,
+                            "Formation": 8,
+                            "Manuvering": 8,
+                            "Spotting": 8,
+                            "Intelligence": 7,
+                            "Courage": 10,
+                            "Defence": 8,
+                            "Attack": 10
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Jasmine Patel",
+                        "Specialisation": "Frigate",
+                        "Gender": "Female",
+                        "Description": "A former fleet communications specialist who links her Argus's sensors seamlessly with BDF AWACS and ground radar stations.",
+                        "Skill": {
+                            "Concealment": 10,
+                            "Communication": 10,
+                            "Formation": 6,
+                            "Manuvering": 7,
+                            "Spotting": 7,
+                            "Intelligence": 10,
+                            "Courage": 5,
+                            "Defence": 6,
+                            "Attack": 7
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Alistair Reid",
+                        "Specialisation": "Frigate",
+                        "Gender": "Female",
+                        "Description": "Veteran of dozens of supply-ship escorts; she is known for refusing to abandon a crippled merchant or landing craft even under heavy air attack.",
+                        "Skill": {
+                            "Concealment": 7,
+                            "Communication": 10,
+                            "Formation": 2,
+                            "Manuvering": 8,
+                            "Spotting": 8,
+                            "Intelligence": 10,
+                            "Courage": 10,
+                            "Defence": 7,
+                            "Attack": 8
+                        }
+                    },
+                    {
+                        "ID": "",
+                        "Rank": "Commander",
+                        "RankShort": "Cdr",
+                        "NameFull": "Harriet Cross",
+                        "Specialisation": "Frigate",
+                        "Gender": "Female",
+                        "Description": "Known for taking her frigate straight into contested straits to soak up enemy attention while the main carrier strike group flanks unseen.",
+                        "Skill": {
+                            "Concealment": 10,
+                            "Communication": 8,
+                            "Formation": 2,
+                            "Manuvering": 10,
+                            "Spotting": 8,
+                            "Intelligence": 10,
+                            "Courage": 8,
+                            "Defence": 8,
+                            "Attack": 6
+                        }
+                    }
+                ]
+            },
+            "ShipTypes": [
+                {
+                    "ShipType": "Carrier",
+                    "ShipNames": [                    
+                        "Invincible", "Illustrious", "Leviathan", "Sovereign",
+                        "Constitution","Vanguard","Majestic", "Valiant",
+                        "Endeavour","Formidable","Albion","Bulwark","Ocean","Wasp",
+                        "Gallipoli","Normandy","Boscali"
+                    ],
+                    "ShipIDConvention": "R##"
+                },
+                {
+                    "ShipType": "LFD",
+                    "ShipNames": [
+                        "Hornet", "Osprey", "Merlin", "Peregrine",
+                        "Goshawk", "Sparrowhawk", "Harrier", "Falcon",
+                        "Buzzard", "Yellowjacket", "Albatross"
+                    ],
+                    "ShipIDConvention": "LFD-##"
+                },
+                {
+                    "ShipType": "Dreadnought",
+                    "ShipNames": [                    
+                        "Dreadnought", "Bellerophon", "Superb", "Temeraire",
+                        "Vangard", "St Vincent", "Collingwood", "Neptune", 
+                        "Colossus", "Hercules", "Monarch"
+                    ],
+                    "ShipIDConvention": "BD1#"
+                },
+                {
+                    "ShipType": "Battleship",
+                    "ShipNames": [                    
+                        "Iowa", "Texus", 
+                        "King George V", "King Charles III", "Vanguard", 
+                        "Agincourt", "Nelson", "Neptune", 
+                        "Eminent Domain", "Dejanus", "Monarch", "Calamity",
+
+                        "Sol", "Titan", "Jupiter"
+                    ],
+                    "ShipIDConvention": "BB1#"
+                },
+                {
+                    "ShipType": "Battlecruiser",
+                    "ShipNames": [
+                        "Hood", "Hood II", "Prince of Wales", "Duke of Edinburgh",
+                        "Hydra",
+
+                        "Athena"
+                    ],
+                    "ShipIDConvention": "BC##"
+                },
+                {
+                    "ShipType": "Cruiser",
+                    "ShipNames": [
+                        "Princeps", "New York", "New York II"
+                    ],
+                    "ShipIDConvention": "CC##"
+                },
+                {
+                    "ShipType": "Light Cruiser",
+                    "ShipNames": [],
+                    "ShipIDConvention": "CL##"
+                },
+                {
+                    "ShipType": "Destroyer",
+                    "ShipNames": [
+                        "Daring", "Darling", "Dauntless", "Diamond",
+                        "Dutchess", "Dragon", "Defender", "Duncan",
+                        "Dianna", "Dingo", "Reliant",
+                        "Sheffield", "Birmingham", "Edinburgh","Gloucester",
+                        "Portsmouth", "Southampton", "Plymouth", "Waymouth",
+                        "Mountbatten", "Oxford", "Caimbrage", "Bournemouth",
+                        "London", "Cardiff", "Hereford", "Glouchester",
+                        "Liverpool", "Derry", "Belfast", "Swindon",
+                        "Buckingham", "Bletchly", "Windsor", "Norwich",
+                        "Lakenheath", "Sunderland", "Lancaster","Sutherland",
+                        "Norfolk","Northumberland","Abberdeen","Glasgow",
+
+                        "Aliceliese", "Nebulis"
+                    ],
+                    "ShipIDConvention": "DD##"
+                },
+                {
+                    "ShipType": "Frigate",
+                    "ShipNames": [
+                        "Sentinel", "Vigilant", "Protector", "Guardian",
+                        "Watchman", "Ardent", "Active", "Antelope",
+                        "Ambuscade",  "Avenger", "Montrose", "Northumberland",
+                        "Sutherland", "Norfolk", "Marlborough", "Grafton",
+                        "Lancaster", "Westminster", "Kent",
+                        "Portland", "Richmond", "Iron Duke",
+                        "Nightingale", "Alexander", "Arianne"
+                    ],
+                    "ShipIDConvention": "F###"
+                },
+                {
+                    "ShipType": "Corvette",
+                    "ShipNames": [
+                        "Katana", "Spear", "Tanto", "Dagger", 
+                        "Rapier", "Sabre", "Cutlass", "Stiletto", 
+                        "Broadsword", "Claymore", "Scimitar", "Gladius", 
+                        "Greatsword", "Longsword", "Excalibur", "Durendal", "Halberd", 
+                        "Lance", "Scabbard", "Hatchet", "Tomahawk",
+                        "Bayonet", "Beowulf", "Darksaber", "Elucidator",
+                        "Naginata", "Joyeuse", "Bowie", "Karambit",
+                        "Switchblade", 
+                        "Drogou", "Aconit", "Lobelia", "Arabis", 
+                        "Flax", "Roselys", "Roselina", "Catalina", 
+                        "Burnet", "Rosebay", "Bombay"
+                    ],
+                    "ShipIDConvention": "D##"
+                },
+                {
+                    "ShipType": "PatrolBoat",
+                    "ShipNames": [ "!SHIP_ID!" ],
+                    "ShipIDConvention": "PB-###"
+                },
+
+                {
+                    "ShipType": "Annex",
+                    "ShipNames": ["Annex", "Aegis", "Atlas", "Apex", "Bastion", "Exclave", "Dominion", "Mandate", "March"],
+                    "ShipIDConvention": "R2#"
+                },
+                {
+                    "ShipType": "Argus",
+                    "ShipNames": ["Argus", "Aegis", "Rampart"],
+                    "ShipIDConvention": "F1##"
+                },
+                {
+                    "ShipType": "Shard",
+                    "ShipNames": ["Shard", "Shrapnel", "Fragment", "Splinter", "Chip"],
+                    "ShipIDConvention": "D##"
+                },
+                {
+                    "ShipType": "Cursor",
+                    "ShipNames": ["Cursor", "Icon", "Fragment", "Splinter", "Chip"],
+                    "ShipIDConvention": "LFD-6#"
+                },
+                {
+                    "ShipType": "Surf",
+                    "ShipNames": [ "!SHIP_ID!" ],
+                    "ShipIDConvention": "PB-###"
+                }
+            ]
+        },
+        {
+            "FactionName": "PALA",
+            "FactionPrefix": "PNS",
+            "Ships": [
+                {
+                    "ShipType": "Carrier",
+                    "ShipClass": "Hyperion",
+                    "ShipName": "Hyperion",
+                    "ShipID": "R16"
+                }
+            ],
+            "ShipTypes": [
+                {
+                    "ShipType": "Carrier",
+                    "ShipNames": [],
+                    "ShipIDConvention": "R##"
+                },
+                {
+                    "ShipType": "LFD",
+                    "ShipNames": [],
+                    "ShipIDConvention": "LFD-##"
+                },
+                {
+                    "ShipType": "Dreadnought",
+                    "ShipNames": [],
+                    "ShipIDConvention": "BD##"
+                },
+                {
+                    "ShipType": "Battleship",
+                    "ShipNames": [],
+                    "ShipIDConvention": "BB##"
+                },
+                {
+                    "ShipType": "Battlecruiser",
+                    "ShipNames": [],
+                    "ShipIDConvention": "BC##"
+                },
+                {
+                    "ShipType": "Cruiser",
+                    "ShipNames": [],
+                    "ShipIDConvention": "CC##"
+                },
+                {
+                    "ShipType": "Light Cruiser",
+                    "ShipNames": [],
+                    "ShipIDConvention": "CL##"
+                },
+                {
+                    "ShipType": "Destroyer",
+                    "ShipNames": [],
+                    "ShipIDConvention": "DD##"
+                },
+                {
+                    "ShipType": "Frigate",
+                    "ShipNames": [],
+                    "ShipIDConvention": "F###"
+                },
+                {
+                    "ShipType": "Corvette",
+                    "ShipNames": [
+                        "Beelzebub", "Lucifer", "Morningstar", "Leviathan", 
+                        "Asura", "Imp", "Incubus", "Hellhound",
+                        "Gargoyle", "Cambion", "Fiend", "Archfiend",
+                        "Demogorgon", "Cacodemon", "Soul", "Revenant",
+                        "Carcass", "Gladiator", "Mirak", "Mehrunes",
+                        "Mosquito", "Pirana", "Wolfhound", "Jackal",
+                        "Centaur", "Unicorn"
+                    ],
+                    "ShipIDConvention": "D##"
+                },
+                {
+                    "ShipType": "PatrolBoat",
+                    "ShipNames": [ "!SHIP_ID!" ],
+                    "ShipIDConvention": "PK-###"
+                },
+
+                {
+                    "ShipType": "Hyperion",
+                    "ShipNames": ["Hyperion", "Primeva", "Liberation", "Alliance", "Revolution"],
+                    "ShipIDConvention": "R1#"
+                },
+                {
+                    "ShipType": "Dynamo",
+                    "ShipNames": ["Dynamo", "Dynamite", "Semtex", "Claymore", "Deflegrate", "Detonate"],
+                    "ShipIDConvention": "DD##"
+                },
+                {
+                    "ShipType": "Shard",
+                    "ShipNames": [],
+                    "ShipIDConvention": "D##"
+                },
+                {
+                    "ShipType": "Surf",
+                    "ShipNames": [ "!SHIP_ID!" ],
+                    "ShipIDConvention": "PK-###"
+                }
+            ]
+        },
+        {
+            "FactionName": "Neutral",
+            "FactionPrefix": "MMS",
+            "Ships": [],
+            
+            "ShipTypes": [
+                {
+                    "ShipType": "Carrier",
+                    "ShipNames": [
+                        "Elshout Express", "Independent Future", "Midnight Sun", "Morning Lily",
+                        "Harsh Winds Blow", "Separation Anxiety"
+                    ],
+                    "ShipIDConvention": "R##"
+                },
+                {
+                    "ShipType": "LFD",
+                    "ShipNames": [
+                        "Clipper Kate", "Independent Future", "Midnight Sun", "Morning Lily"
+                    ],
+                    "ShipIDConvention": "LFD-##"
+                },
+                {
+                    "ShipType": "Dreadnought",
+                    "ShipNames": ["Just Getting Started", "More Bite Than Bark"],
+                    "ShipIDConvention": "BD##"
+                },
+                {
+                    "ShipType": "Battleship",
+                    "ShipNames": [],
+                    "ShipIDConvention": "BB##"
+                },
+                {
+                    "ShipType": "Battlecruiser",
+                    "ShipNames": [],
+                    "ShipIDConvention": "BC##"
+                },
+                {
+                    "ShipType": "Cruiser",
+                    "ShipNames": [],
+                    "ShipIDConvention": "CC##"
+                },
+                {
+                    "ShipType": "Light Cruiser",
+                    "ShipNames": ["Long Lance"],
+                    "ShipIDConvention": "CL##"
+                },
+                {
+                    "ShipType": "Destroyer",
+                    "ShipNames": ["I Stare Transfixed", "Through Valour Alone", "Forward Until Dawn", "The High Ground"],
+                    "ShipIDConvention": "DD##"
+                },
+                {
+                    "ShipType": "Frigate",
+                    "ShipNames": [
+                        "Winter Chain", "Stout Coral", "Loom of Karina", "Push Not Shove"
+                    ],
+                    "ShipIDConvention": "F###"
+                },
+                {
+                    "ShipType": "Corvette",
+                    "ShipNames": [
+                        "Radar Noise", "Sleight Of Hand", "Slap Dash", "According To Plan", 
+                        "Friend Or Foe"
+                    ],
+                    "ShipIDConvention": "D##"
+                },
+                {
+                    "ShipType": "PatrolBoat",
+                    "ShipNames": [ "!SHIP_ID!" ],
+                    "ShipIDConvention": "PK-###"
+                }
+            ]
+        }
+    ]
+}
